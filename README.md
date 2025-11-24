@@ -111,9 +111,6 @@ src/edu/ccrm/
 
  <img width="1920" height="1080" alt="Screenshot 2025-09-17 221707" src="https://github.com/user-attachments/assets/1dde0e6b-a2d9-4a43-aa86-e5c2cedffe6a" />
 
-
-
-
-Author: Naina Yadav
+Author: Pradeepti Srivastava
 
 
